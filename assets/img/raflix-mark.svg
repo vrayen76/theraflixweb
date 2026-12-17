@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- Minimalist Raflix R monogram (three geometric segments, 108 viewport).
+       Single-colour silhouette tinted via srcIn with Charcoal/Gold (#D89838)
+       or the active Material 3 accent. -->
+  <path fill="#D89838" stroke="#D89838" stroke-width="0.4" stroke-linejoin="miter" d="M22,16 L38,16 L38,92 L22,92 Z"/>
+  <path fill="#D89838" stroke="#D89838" stroke-width="0.4" stroke-linejoin="miter" d="M38,16 L72,16 L86,29 L86,47 L72,58 L38,58 L38,44 L67,44 L72,39 L72,33 L67,29 L38,29 Z"/>
+  <path fill="#D89838" stroke="#D89838" stroke-width="0.4" stroke-linejoin="miter" d="M48,58 L66,58 L88,92 L69,92 Z"/>
+</svg>

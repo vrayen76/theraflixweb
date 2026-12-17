@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Raflix — Movies, series, anime and live TV for Android</title>
+<meta name="description" content="Raflix brings movies, TV series, anime and live TV together in one Android app for phones, tablets and Android TV. Free, no ads, up to five profiles, offline downloads and Raflix AI." />
+<meta name="theme-color" content="#000000" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" type="image/svg+xml" href="assets/img/raflix-icon.svg" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<!-- If you connect a custom domain, replace every https://vrayen76.github.io/theraflixweb/ in this file, sitemap.xml and robots.txt with it -->
+<link rel="canonical" href="https://vrayen76.github.io/theraflixweb/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Raflix" />
+<meta property="og:title" content="Raflix for Android" />
+<meta property="og:description" content="Movies, series, anime and live TV in one app. Phone, tablet and Android TV." />
+<meta property="og:url" content="https://vrayen76.github.io/theraflixweb/" />
+<meta property="og:image" content="https://vrayen76.github.io/theraflixweb/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Raflix for Android" />
+<meta name="twitter:description" content="Movies, series, anime and live TV in one app. Phone, tablet and Android TV." />
+<meta name="twitter:image" content="https://vrayen76.github.io/theraflixweb/og.jpg" />
+<link rel="preload" href="assets/fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Raflix",
+  "operatingSystem": "Android 7.0+",
+  "applicationCategory": "EntertainmentApplication",
+  "softwareVersion": "11.0.0",
+  "fileSize": "100MB",
+  "downloadUrl": "https://github.com/vrayen76/raflix-apk/releases/latest",
+  "inLanguage": ["en", "ar", "es", "fr", "hi", "it"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "sameAs": ["https://t.me/theraflix", "https://github.com/vrayen76/raflix-apk"]
+}
+</script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+<script src="assets/i18n.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"><div class="art"></div><div class="art b"></div></div>
+
+<!-- ========== Header ========== -->
+<header class="topbar flat" id="topbar">
+  <div class="bar glass">
+    <a href="#top" class="logo" aria-label="Raflix"><span class="logo-mark"><img src="assets/img/raflix-mark.svg" alt="" width="26" height="26" /></span>Raflix</a>
+    <nav class="nav" id="nav">
+      <span class="ind"></span>
+      <a href="#tour" data-t="nav.inside">Inside</a>
+      <a href="#player" data-t="nav.player">Player</a>
+      <a href="#features" data-t="nav.features">Features</a>
+      <a href="#tv" data-t="nav.tv">TV</a>
+      <a href="#privacy" data-t="nav.privacy">Privacy</a>
+      <a href="#release" data-t="nav.new">What's new</a>
+    </nav>
+    <div class="hdr-right">
+      <div class="lang" id="lang">
+        <button aria-haspopup="true" aria-expanded="false" id="langBtn" aria-label="Language"><i data-lucide="languages"></i><span class="code" id="langCode">EN</span></button>
+        <div class="lang-menu glass" role="menu" id="langMenu"></div>
+      </div>
+      <a class="pill pill-gold" data-apk href="https://github.com/vrayen76/raflix-apk/releases/latest"><i data-lucide="download"></i><span class="lbl" data-t="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<nav class="dock glass" id="dock" aria-label="Sections">
+  <span class="ind"></span>
+  <a href="#top" aria-label="Home"><i data-lucide="house"></i></a>
+  <a href="#tour" aria-label="Inside"><i data-lucide="smartphone"></i></a>
+  <a href="#features" aria-label="Features"><i data-lucide="compass"></i></a>
+  <a href="#release" aria-label="What's new"><i data-lucide="sparkles"></i></a>
+  <a href="#install" aria-label="Install"><i data-lucide="download"></i></a>
+</nav>
+
+<main id="top">
+
+<!-- ========== Hero ========== -->
+<section class="hero" data-spy="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="chip glass rv"><span class="dot"></span><span><span data-t="hero.latest">Latest release</span> · <bdi>Raflix <span data-ver>v11.0.0</span></bdi></span></span>
+      <h1 class="rv" style="--d:.06s"><span data-t="hero.h1a" style="color:#fff;white-space:normal">Every movie. Every show.</span> <span data-t="hero.h1b">One app.</span></h1>
+      <p class="lede rv" style="--d:.12s" data-t="hero.lede">Movies, TV series, anime and live TV in one Android app. Keep your own lists across up to five profiles, save titles for offline, and ask Raflix AI when you can't decide.</p>
+      <div class="cta rv" style="--d:.18s">
+        <a class="pill pill-gold pill-lg" data-apk href="https://github.com/vrayen76/raflix-apk/releases/latest"><i data-lucide="download"></i><span><span data-t="hero.dl">Download</span> <span data-ver>v11.0.0</span></span></a>
+        <a class="pill pill-glass pill-lg" href="#release"><i data-lucide="sparkles"></i><span data-t="hero.notes">What's new</span></a>
+      </div>
+      <p class="size-note rv" style="--d:.22s" data-t="hero.size">Free · No ads · Android 7.0 or newer · about 100 MB</p>
+      <div class="facts rv" style="--d:.26s">
+        <span><i data-lucide="tablet-smartphone"></i><span data-t="hero.f1">Phone, tablet &amp; Android TV</span></span>
+        <span><i data-lucide="badge-check"></i><span data-t="hero.f2">Free, no ads</span></span>
+        <span><i data-lucide="languages"></i><span data-t="hero.f3">Six languages</span></span>
+      </div>
+    </div>
+
+    <div class="stage rv" style="--d:.1s" id="stage">
+      <button class="phone p2" data-lb="8" aria-label="Title page"><img src="assets/img/title-details.webp" width="720" height="1542" alt="Raflix title page with Resume and Download buttons" /></button>
+      <div class="phone p1"><video id="heroVid" src="assets/img/tour.mp4" poster="assets/img/tour-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Scrolling through the Raflix home screen and opening a title"></video></div>
+      <div class="float-chip glass fc1"><span class="ic"><i data-lucide="play"></i></span><span data-t="chip.resume">Pick up where you left off</span></div>
+      <div class="float-chip glass fc2"><span class="ic"><i data-lucide="download"></i></span><span data-t="chip.offline">Save for offline</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Screens tour ========== -->
+<section id="tour" data-spy="tour">
+  <div class="wrap tour">
+    <div class="tour-copy">
+      <div class="sec-head rv" style="margin:0">
+        <span class="eyebrow" data-t="tour.eyebrow">Inside the app</span>
+        <h2 data-t="tour.h2">Glass on black, built for long nights.</h2>
+      </div>
+      <div class="tlist glass rv" id="seg" role="tablist">
+        <button role="tab" class="on" aria-selected="true" data-i="0"><i data-lucide="house"></i><span data-t="tab.home">Home</span></button>
+        <button role="tab" data-i="1"><i data-lucide="search"></i><span data-t="tab.search">Search & AI</span></button>
+        <button role="tab" data-i="2"><i data-lucide="radio-tower"></i><span data-t="tab.live">Live TV</span></button>
+        <button role="tab" data-i="3"><i data-lucide="chart-no-axes-column"></i><span data-t="tab.insights">Insights</span></button>
+        <button role="tab" data-i="4"><i data-lucide="bell"></i><span data-t="tab.notif">Notifications</span></button>
+        <button role="tab" data-i="5"><i data-lucide="hard-drive-download"></i><span data-t="tab.dl">Downloads</span></button>
+        <button role="tab" data-i="6"><i data-lucide="users"></i><span data-t="tab.prof">Profiles</span></button>
+        <button role="tab" data-i="7"><i data-lucide="settings-2"></i><span data-t="tab.set">Settings</span></button>
+      </div>
+      <div class="tour-text swap rv" id="tourText"></div>
+    </div>
+    <div class="tour-view rv" style="--d:.1s">
+      <div class="halo"></div>
+      <div>
+        <button class="phone" id="tourPhone" aria-label="Enlarge"><img id="tourImg" src="assets/img/home.webp" width="720" height="1536" alt="" /></button>
+        <div class="dots" id="tourDots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Player ========== -->
+<section id="player" data-spy="player">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow" data-t="player.eyebrow">The player</span>
+      <h2 data-t="player.h2">Everything you need, one tap away.</h2>
+      <p class="lede" data-t="player.lede">The built-in landscape player keeps its controls in glass rings over the picture, and switches to another source on its own if one stops working.</p>
+    </div>
+    <button class="player-frame glass rv" data-lb="9" aria-label="Player"><img src="assets/img/player.webp" width="1600" height="720" loading="lazy" alt="Raflix landscape player playing Black Clover, with skip, play, speed, lock, aspect, source, subtitle, quality and next controls" /></button>
+    <div class="controls rv" style="--d:.08s">
+      <div class="ctl"><span class="ring"><i data-lucide="rotate-ccw"></i></span><span data-t="ctl.skip">10s back &amp; forward</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="gauge"></i></span><span data-t="ctl.speed">Playback speed</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="lock-open"></i></span><span data-t="ctl.lock">Lock controls</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="shrink"></i></span><span data-t="ctl.aspect">Aspect ratio</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="server"></i></span><span data-t="ctl.source">Switch source</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="captions"></i></span><span data-t="ctl.subs">Subtitles</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="badge-check"></i></span><span data-t="ctl.quality">Video quality</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="skip-forward" class="flip"></i></span><span data-t="ctl.next">Next episode</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="volume-2"></i></span><span data-t="ctl.audio">Audio track</span></div>
+      <div class="ctl"><span class="ring"><i data-lucide="picture-in-picture-2"></i></span><span data-t="ctl.pip">Picture-in-picture</span></div>
+    </div>
+    <div class="extras">
+      <div class="extra glass rv"><i data-lucide="fast-forward"></i><h3 data-t="px.intro.h">Skip intro</h3><p data-t="px.intro.p">Jump past the opening on episodes that have intro markers.</p></div>
+      <div class="extra glass rv" style="--d:.05s"><i data-lucide="life-buoy"></i><h3 data-t="px.fall.h">Automatic fallback</h3><p data-t="px.fall.p">If a source dies mid-film, Raflix tries the next one and resumes at the same second.</p></div>
+      <div class="extra glass rv" style="--d:.1s"><i data-lucide="picture-in-picture"></i><h3 data-t="px.mini.h">Mini player</h3><p data-t="px.mini.p">Keep watching in a floating window while you browse for the next thing.</p></div>
+      <div class="extra glass rv" style="--d:.15s"><i data-lucide="hand"></i><h3 data-t="px.tap.h">Double-tap that adds up</h3><p data-t="px.tap.p">Tap the edge again and the jump grows: +10s, +20s, +30s. Same on the left to go back.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Features ========== -->
+<section id="features" data-spy="features">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow" data-t="feat.eyebrow">Features</span>
+      <h2 data-t="feat.h2">Find it, save it, watch it.</h2>
+    </div>
+
+    <div class="bento">
+      <article class="card glass sheen c-4 rv">
+        <span class="ic"><i data-lucide="clapperboard"></i></span>
+        <h3 data-t="f.cat.h">Every format in one catalog</h3>
+        <p data-t="f.cat.p">Home brings a featured spotlight, Top 10, Continue Watching and rows for every taste. Discover filters by genre, year and country, and New &amp; Hot shows what's arriving.</p>
+        <div class="formats"><span data-t="fmt.all">All</span><span data-t="fmt.movies">Movies</span><span data-t="fmt.series">Series</span><span data-t="fmt.anime">Anime</span><span data-t="fmt.live">Live TV</span></div>
+      </article>
+
+      <article class="card glass sheen c-2 rv" style="--d:.06s">
+        <span class="ic"><i data-lucide="flame"></i></span>
+        <h3 data-t="f.upd.h">Daily Updates</h3>
+        <p data-t="f.upd.p">Trending titles, recent releases, new episodes and upcoming movies, refreshed every day.</p>
+      </article>
+
+      <article class="card glass sheen c-3 rv">
+        <span class="ic"><i data-lucide="sparkles"></i></span>
+        <h3 data-t="f.ai.h">Raflix AI</h3>
+        <p data-t="f.ai.p">Describe a mood and get movie, series or anime picks with their posters. Tap the mic to dictate; Raflix asks for the microphone only then.</p>
+      </article>
+
+      <article class="card glass sheen c-3 rv" style="--d:.06s">
+        <span class="ic"><i data-lucide="users"></i></span>
+        <h3 data-t="f.prof.h">Up to five profiles</h3>
+        <p data-t="f.prof.p">Each one gets its own name, username, avatar or photo, lists and history. Add an optional four-digit PIN, pick a startup profile, and export a profile as a backup.</p>
+      </article>
+
+      <article class="card glass sheen c-2 rv">
+        <span class="ic"><i data-lucide="bookmark"></i></span>
+        <h3 data-t="f.lists.h">Lists that are yours</h3>
+        <p data-t="f.lists.p">Watchlist, likes, dislikes and named lists with their own covers. Bring lists over from IMDb or TMDB.</p>
+      </article>
+
+      <article class="card glass sheen c-2 rv" style="--d:.05s">
+        <span class="ic"><i data-lucide="hard-drive-download"></i></span>
+        <h3 data-t="f.off.h">Offline downloads</h3>
+        <p data-t="f.off.p">Save movies and episodes with the audio track you choose, then play them or export them to storage.</p>
+      </article>
+
+      <article class="card glass sheen c-2 rv" style="--d:.1s">
+        <span class="ic"><i data-lucide="radio-tower"></i></span>
+        <h3 data-t="f.live.h">Live TV with backups</h3>
+        <p data-t="f.live.p">Thousands of channels from free sources, sorted A to Z and by category, with favorites, recents and backup streams.</p>
+        <div class="list-mini">
+          <div class="now"><span><small data-t="f.live.now">NOW PLAYING</small><span data-t="f.live.s1">Stream 1</span></span><i data-lucide="check"></i></div>
+          <div><span data-t="f.live.s2">Stream 2</span><i data-lucide="chevron-right" class="flip"></i></div>
+        </div>
+      </article>
+
+      <article class="card glass sheen c-3 rv">
+        <span class="ic"><i data-lucide="chart-no-axes-column"></i></span>
+        <h3 data-t="f.ins.h">Viewing Insights</h3>
+        <p data-t="f.ins.p">Every session is logged on your device and turned into charts, streaks and a recap card you can share.</p>
+      </article>
+
+      <article class="card glass sheen c-3 rv" style="--d:.06s">
+        <span class="ic"><i data-lucide="layout-dashboard"></i></span>
+        <h3 data-t="f.wid.h">Home-screen widgets</h3>
+        <p data-t="f.wid.p">Movie and show of the day, Continue Watching, My List and your viewing insights, right on the home screen.</p>
+      </article>
+
+      <article class="card glass sheen c-2 rv">
+        <span class="ic"><i data-lucide="layout-grid"></i></span>
+        <h3 data-t="f.icon.h">Choose your app icon</h3>
+        <p data-t="f.icon.p">Settings → App Icon switches the launcher icon. Try it:</p>
+        <div class="icons" id="icons">
+          <button class="app-ic on"><img src="assets/img/icon-raflix.png" alt="" width="58" height="58" />Raflix</button>
+          <button class="app-ic"><img src="assets/img/icon-netflix.png" alt="" width="58" height="58" />Netflix</button>
+          <button class="app-ic"><img src="assets/img/icon-prime.png" alt="" width="58" height="58" />Prime Video</button>
+          <button class="app-ic"><img src="assets/img/icon-calculator.png" alt="" width="58" height="58" /><span data-t="f.icon.calc">Calculator</span></button>
+        </div>
+      </article>
+
+      <article class="card glass sheen c-2 rv" style="--d:.05s">
+        <span class="ic"><i data-lucide="palette"></i></span>
+        <h3 data-t="f.theme.h">Themes</h3>
+        <p data-t="f.theme.p">System, light, dark or AMOLED black, an ambient color pulled from the artwork, and a switch for the glass effect.</p>
+        <div class="themes" aria-hidden="true">
+          <span style="background:#f5f5f5;color:#111" data-l="Light"></span>
+          <span style="background:#161716;color:#fff" data-l="Dark"></span>
+          <span style="background:#000;color:#fff" data-l="AMOLED"></span>
+          <span style="background:linear-gradient(135deg,#0a3a4a,#3b2a10);color:#fff" data-l="Ambient"></span>
+        </div>
+      </article>
+
+      <article class="card glass sheen c-2 rv" style="--d:.1s">
+        <span class="ic"><i data-lucide="languages"></i></span>
+        <h3 data-t="f.lang.h">Six languages</h3>
+        <p data-t="f.lang.p">The whole app, including right-to-left Arabic.</p>
+        <div class="langs"><span>English</span><span>العربية</span><span>Español</span><span>Français</span><span>हिन्दी</span><span>Italiano</span></div>
+      </article>
+
+      <article class="card glass sheen c-6 rv" style="grid-column:1/-1">
+        <span class="ic"><i data-lucide="key-round"></i></span>
+        <h3 data-t="f.keys.h">Bring your own keys</h3>
+        <p data-t="f.keys.p">Advanced Settings accepts personal TMDB and Groq API keys. They're kept in encrypted storage on your device, and Raflix keeps using its built-in services unless you add one.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TV ========== -->
+<section id="tv" data-spy="tv">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow" data-t="tv.eyebrow">Android TV</span>
+      <h2 data-t="tv.h2">Same Raflix, from the couch.</h2>
+    </div>
+    <div class="tv-grid">
+      <div class="tv-hero glass rv">
+        <div>
+          <h3 data-t="tv.hh">Full parity with mobile.</h3>
+          <p data-t="tv.hp">TV mode has its own interface built for a remote, with the same profiles, lists, downloads and settings as your phone. Focus moves where you expect it to, and every screen has shortcuts back to what you were doing.</p>
+        </div>
+        <div class="tv-screen" aria-hidden="true">
+          <div class="ui">
+            <div class="who" data-t="tv.who">Who's watching?</div>
+            <div class="avs" id="tvAvs"><span class="av">R</span><span class="av f">S</span><span class="av">M</span><span class="av">K</span></div>
+            <div class="hint"><i data-lucide="circle-dot"></i><span data-t="tv.hint">OK to select · PIN protected</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tv-item glass rv"><i data-lucide="user-round-cog"></i><div><h3 data-t="tv.i1h">Profiles on the big screen</h3><p data-t="tv.i1p">Remote-friendly profile picker, PIN pad, profile editing, backup import and export.</p></div></div>
+      <div class="tv-item glass rv" style="--d:.05s"><i data-lucide="download"></i><div><h3 data-t="tv.i2h">Downloads &amp; Daily Updates</h3><p data-t="tv.i2p">The same offline library and daily picks you have on your phone.</p></div></div>
+      <div class="tv-item glass rv"><i data-lucide="sparkles"></i><div><h3 data-t="tv.i3h">Raflix AI and an Anime page</h3><p data-t="tv.i3p">Ask for something to watch with the remote keyboard, or browse anime by genre.</p></div></div>
+      <div class="tv-item glass rv" style="--d:.05s"><i data-lucide="settings-2"></i><div><h3 data-t="tv.i4h">All the settings</h3><p data-t="tv.i4p">Subtitles, API keys, theme, app icon, startup profile, launch mode and default home screen.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Privacy ========== -->
+<section id="privacy" data-spy="privacy">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow" data-t="priv.eyebrow">Privacy</span>
+      <h2 data-t="priv.h2">What you watch stays on your phone.</h2>
+      <p class="lede" data-t="priv.lede">No accounts and no Raflix servers holding your data. Browsing the catalog needs the internet; your history and profiles never leave the device.</p>
+    </div>
+    <div class="priv">
+      <article class="card glass sheen rv">
+        <span class="ic"><i data-lucide="eye-off"></i></span>
+        <h3 data-t="priv.1h">No usage analytics</h3>
+        <p data-t="priv.1p">The analytics service inside Raflix does nothing. Screen views, searches and watch history are never sent anywhere.</p>
+      </article>
+      <article class="card glass sheen rv" style="--d:.06s">
+        <span class="ic"><i data-lucide="message-square-lock"></i></span>
+        <h3 data-t="priv.2h">Clear AI routing</h3>
+        <p data-t="priv.2p">AI chat goes through Raflix's Cloudflare proxy to Groq. Add your own Groq key and it goes straight to Groq instead; a rejected key is reported, never silently swapped.</p>
+        <div class="flow"><span>Raflix</span><i data-lucide="arrow-right" class="flip"></i><span>Proxy</span><i data-lucide="arrow-right" class="flip"></i><span>Groq</span></div>
+      </article>
+      <article class="card glass sheen rv" style="--d:.12s">
+        <span class="ic"><i data-lucide="shield-check"></i></span>
+        <h3 data-t="priv.3h">Verified updates</h3>
+        <p data-t="priv.3p">The in-app updater only downloads over HTTPS and checks every APK's SHA-256 before installing. No cleartext traffic, and PINs and keys sit in encrypted storage.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Release ========== -->
+<section id="release" data-spy="release">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow" data-t="rel.eyebrow">What's new</span>
+      <h2 id="relH2">Raflix 11.0</h2>
+    </div>
+    <div class="rel">
+      <div class="rel-main glass rv" id="relMain"></div>
+      <div class="acc rv" style="--d:.08s" id="relOlder"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Install ========== -->
+<section id="install" data-spy="install">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow" data-t="inst.eyebrow">Install</span>
+      <h2 data-t="inst.h2">Three steps to your first episode.</h2>
+    </div>
+    <div class="steps">
+      <div class="step glass rv"><span class="num">01</span><h3 data-t="inst.1h">Download the APK</h3><p data-t="inst.1p">Get the latest build from the official GitHub release. That's the only place Raflix is published.</p></div>
+      <div class="step glass rv" style="--d:.06s"><span class="num">02</span><h3 data-t="inst.2h">Allow the install</h3><p data-t="inst.2p">Open the file. Android may ask you to allow installs from the browser or file manager you used.</p></div>
+      <div class="step glass rv" style="--d:.12s"><span class="num">03</span><h3 data-t="inst.3h">Pick a profile</h3><p data-t="inst.3p">Create a profile, add a PIN if you like, and start browsing. Later updates install over the top and keep your data.</p></div>
+    </div>
+    <div class="reqs">
+      <div class="req glass rv"><i data-lucide="smartphone"></i><div><b data-t="req.os">Android 7.0 or newer</b><span data-t="req.osS">Phones, tablets and Android TV</span></div></div>
+      <div class="req glass rv" style="--d:.05s"><i data-lucide="hard-drive"></i><div><b data-t="req.size">About 100 MB</b><span data-t="req.sizeS">One APK for every device</span></div></div>
+      <div class="req glass rv" style="--d:.1s"><i data-lucide="wifi"></i><div><b data-t="req.net">Internet connection</b><span data-t="req.netS">Except for downloaded titles</span></div></div>
+    </div>
+    <div class="verify glass rv">
+      <div class="l">
+        <i data-lucide="fingerprint"></i>
+        <div style="min-width:0"><b><span data-t="inst.sha">SHA-256 for</span> <span data-ver>v11.0.0</span></b><code id="sha" dir="ltr">701f0bebd3977056993d4ddb1ef034fc07800d7cdbcc90c382e2196949f80409</code></div>
+      </div>
+      <button class="pill pill-glass" id="copySha"><i data-lucide="copy"></i><span data-t="inst.copy">Copy</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head center rv">
+      <span class="eyebrow" data-t="faq.eyebrow">FAQ</span>
+      <h2 data-t="faq.h2">Good questions.</h2>
+    </div>
+    <div class="acc rv">
+      <div class="acc-item glass open"><button aria-expanded="true"><span data-t="faq.0q">Is Raflix really free?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.0a">Yes. No subscription, no in-app purchases and no ads.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.1q">Will updating erase my profiles or lists?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.1a">No. Installing a new version over your current one keeps your profiles, lists, preferences and subtitle choices. The app also tells you when an update is available.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.2q">Which devices does it run on?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.2a">Android 7.0 or newer, on phones, tablets and Android TV. Raflix detects a TV and opens its remote-friendly interface; you can switch modes in Settings.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.3q">Do I need an account?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.3a">No. Profiles are local to the device. To move them to another device, export a backup and import it there.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.4q">Why can't every title play or download?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.4a">It depends on the title and on which sources have it. Raflix checks that a stream really is the title and episode you picked, and falls back to another source automatically when one fails.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.5q">Can I use my own TMDB or Groq key?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.5a">Yes, in Advanced Settings. Keys are kept in encrypted storage on the device. With your own Groq key, AI chat goes straight to Groq instead of through the Raflix proxy.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.6q">Can I set any picture as the app icon?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.6a">No. Android doesn't let an app swap its launcher icon for an arbitrary image, so Raflix ships four: Raflix, Netflix, Prime Video and Calculator.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.8q">Where do I report a bug or ask for a feature?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.8a">In the Raflix community on Telegram, @theraflix. Include your Raflix version, your device and Android version, what you did, and a screenshot if you can.</div></div></div></div>
+      <div class="acc-item glass"><button aria-expanded="false"><span data-t="faq.7q">Where should I download Raflix?</span><span class="chev"><i data-lucide="chevron-down"></i></span></button>
+        <div class="acc-body"><div><div class="in" data-t="faq.7a">Only from the official releases at github.com/vrayen76/raflix-apk. Compare the SHA-256 above if you want to be sure your file is untouched.</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Final CTA ========== -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final glass rv">
+      <span class="logo-mark"><img src="assets/img/raflix-mark.svg" alt="" width="46" height="46" /></span>
+      <h2 data-t="final.h2">Press play tonight.</h2>
+      <p class="lede" data-t="final.p">Free, with no ads. Phone, tablet and Android TV.</p>
+      <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px">
+        <a class="pill pill-gold pill-lg" data-apk href="https://github.com/vrayen76/raflix-apk/releases/latest"><i data-lucide="download"></i><span><span data-t="hero.dl">Download</span> <span data-ver>v11.0.0</span></span></a>
+        <a class="pill pill-glass pill-lg" href="https://t.me/theraflix" target="_blank" rel="noopener"><i data-lucide="send"></i><span data-t="final.tg">Join the community</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="logo" style="padding:0"><span class="logo-mark" style="width:34px;height:34px"><img src="assets/img/raflix-mark.svg" alt="" width="20" height="20" /></span>Raflix</a>
+    <nav>
+      <a href="https://github.com/vrayen76/raflix-apk" target="_blank" rel="noopener"><i data-lucide="github"></i>GitHub</a>
+      <a href="https://t.me/theraflix" target="_blank" rel="noopener"><i data-lucide="send"></i><span data-t="foot.tg">Telegram community</span></a>
+      <a href="https://www.instagram.com/vrayen76/" target="_blank" rel="noopener"><i data-lucide="instagram"></i>Instagram</a>
+    </nav>
+  </div>
+  <div class="wrap"><p class="legal" data-t="legal">This product uses the TMDB API but is not endorsed or certified by TMDB. Netflix and Prime Video are trademarks of their owners; Raflix is not affiliated with them.</p></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot">
+  <button class="x pill-glass" id="lbX" aria-label="Close"><i data-lucide="x"></i></button>
+  <button class="nv p pill-glass" id="lbP" aria-label="Previous"><i data-lucide="chevron-left"></i></button>
+  <figure><img id="lbImg" src="" alt="" /><figcaption id="lbCap"></figcaption></figure>
+  <button class="nv n pill-glass" id="lbN" aria-label="Next"><i data-lucide="chevron-right"></i></button>
+</div>
+
+<div class="toast glass" id="toast"><i data-lucide="check"></i><span id="toastT"></span></div>
+</body>
+</html>
