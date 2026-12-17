@@ -418,3 +418,31 @@ main{transition:opacity .35s var(--ease)}
   .tlist::-webkit-scrollbar{display:none}
   .tlist button{flex:none;height:44px;border-radius:var(--r-pill);scroll-snap-align:center}
 }
+
+/* ---------- v3 fixes ---------- */
+img{height:auto}
+.phone img,.phone video,.tv-screen img{height:100%}
+/* lightbox: picture on top, controls below it, close in the corner */
+.lb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+  padding:calc(76px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom))}
+.lb figure{display:flex;flex-direction:column;align-items:center;gap:14px;min-height:0;max-width:100%}
+.lb img{width:auto;height:auto;max-width:min(94vw,1300px);max-height:calc(100dvh - 250px);object-fit:contain;border-radius:22px}
+.lb figcaption{padding:0 8px;max-width:520px;font-size:16px}
+.lb .x{position:fixed;top:calc(16px + env(safe-area-inset-top));inset-inline-end:16px;left:auto;transform:none}
+.lb .lb-ctl{display:flex;align-items:center;gap:18px}
+.lb .nv{position:static;transform:none;width:52px;height:52px}
+.lb-count{min-width:54px;text-align:center;font-weight:700;color:var(--ink-3);font-size:15px;font-variant-numeric:tabular-nums}
+/* theme chips: label centred inside each swatch */
+.themes span{display:grid;place-items:center;font-size:12px;font-weight:700;letter-spacing:.01em;white-space:nowrap;padding:0 4px;min-width:0}
+.themes span::after{content:none}
+/* TV mock: real profile pictures */
+.tv-screen .av{overflow:visible;background:none;border:0;position:relative}
+.tv-screen .av img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid var(--line);transition:border-color .3s,box-shadow .3s}
+.tv-screen .av.f img{border-color:var(--gold);box-shadow:0 0 0 5px rgba(216,152,56,.22)}
+.tv-screen .av.f{border:0;box-shadow:none}
+.tv-screen .av small{position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);font-size:clamp(8px,1vw,12px);font-weight:700;color:var(--ink-2);white-space:nowrap}
+.tv-screen .ui{gap:9%}
+.tv-screen .av{aspect-ratio:auto;display:flex;flex-direction:column;align-items:center;gap:6px}
+.tv-screen .av img{aspect-ratio:1;height:auto}
+.tv-screen .av small{position:static;transform:none}
+.tv-screen .ui{gap:7%}

@@ -41,7 +41,7 @@ All images live in `assets/img/`. To replace one, upload a new file **with the s
 
 Phone screenshots look best at 720 × 1600 or similar. They must be `.webp`; to convert a
 PNG or JPG, use any free online "PNG to WebP" converter, or `cwebp -q 82 in.png -o out.webp`.
-Blur any real faces in profile photos before uploading.
+The TV "Who's watching?" pictures are `avatar-1.webp` to `avatar-4.webp` (square, 160 × 160).
 
 ## Files
 

@@ -103,7 +103,7 @@
     </div>
 
     <div class="stage rv" style="--d:.1s" id="stage">
-      <button class="phone p2" data-lb="8" aria-label="Title page"><img src="assets/img/title-details.webp" width="720" height="1542" alt="Raflix title page with Resume and Download buttons" /></button>
+      <div class="phone p2" aria-hidden="true"><img src="assets/img/title-details.webp" width="720" height="1542" alt="" /></div>
       <div class="phone p1"><video id="heroVid" src="assets/img/tour.mp4" poster="assets/img/tour-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Scrolling through the Raflix home screen and opening a title"></video></div>
       <div class="float-chip glass fc1"><span class="ic"><i data-lucide="play"></i></span><span data-t="chip.resume">Pick up where you left off</span></div>
       <div class="float-chip glass fc2"><span class="ic"><i data-lucide="download"></i></span><span data-t="chip.offline">Save for offline</span></div>
@@ -256,10 +256,10 @@
         <h3 data-t="f.theme.h">Themes</h3>
         <p data-t="f.theme.p">System, light, dark or AMOLED black, an ambient color pulled from the artwork, and a switch for the glass effect.</p>
         <div class="themes" aria-hidden="true">
-          <span style="background:#f5f5f5;color:#111" data-l="Light"></span>
-          <span style="background:#161716;color:#fff" data-l="Dark"></span>
-          <span style="background:#000;color:#fff" data-l="AMOLED"></span>
-          <span style="background:linear-gradient(135deg,#0a3a4a,#3b2a10);color:#fff" data-l="Ambient"></span>
+          <span style="background:#f5f5f5;color:#111">Light</span>
+          <span style="background:#161716;color:#fff">Dark</span>
+          <span style="background:#000;color:#fff">AMOLED</span>
+          <span style="background:linear-gradient(135deg,#0a3a4a,#3b2a10);color:#fff">Ambient</span>
         </div>
       </article>
 
@@ -295,7 +295,7 @@
         <div class="tv-screen" aria-hidden="true">
           <div class="ui">
             <div class="who" data-t="tv.who">Who's watching?</div>
-            <div class="avs" id="tvAvs"><span class="av">R</span><span class="av f">S</span><span class="av">M</span><span class="av">K</span></div>
+            <div class="avs" id="tvAvs"><span class="av"><img src="assets/img/avatar-1.webp" alt="" width="160" height="160" loading="lazy" /><small>@r2n</small></span><span class="av f"><img src="assets/img/avatar-2.webp" alt="" width="160" height="160" loading="lazy" /><small>@you</small></span><span class="av"><img src="assets/img/avatar-3.webp" alt="" width="160" height="160" loading="lazy" /><small>@yyyy</small></span><span class="av"><img src="assets/img/avatar-4.webp" alt="" width="160" height="160" loading="lazy" /><small>@jhhyu</small></span></div>
             <div class="hint"><i data-lucide="circle-dot"></i><span data-t="tv.hint">OK to select · PIN protected</span></div>
           </div>
         </div>
@@ -438,9 +438,12 @@
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot">
   <button class="x pill-glass" id="lbX" aria-label="Close"><i data-lucide="x"></i></button>
-  <button class="nv p pill-glass" id="lbP" aria-label="Previous"><i data-lucide="chevron-left"></i></button>
   <figure><img id="lbImg" src="" alt="" /><figcaption id="lbCap"></figcaption></figure>
-  <button class="nv n pill-glass" id="lbN" aria-label="Next"><i data-lucide="chevron-right"></i></button>
+  <div class="lb-ctl" dir="ltr">
+    <button class="nv pill-glass" id="lbP" aria-label="Previous"><i data-lucide="chevron-left"></i></button>
+    <span class="lb-count" id="lbCount"></span>
+    <button class="nv pill-glass" id="lbN" aria-label="Next"><i data-lucide="chevron-right"></i></button>
+  </div>
 </div>
 
 <div class="toast glass" id="toast"><i data-lucide="check"></i><span id="toastT"></span></div>

@@ -232,7 +232,7 @@
   /* ---------- lightbox ---------- */
   const lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
   let li = 0, lastFocus;
-  function showLb() { lbImg.src = SHOTS[li]; const c = (t('cap') || [])[li] || ''; lbImg.alt = c; lbCap.textContent = c; }
+  function showLb() { lbImg.src = SHOTS[li]; const c = (t('cap') || [])[li] || ''; lbImg.alt = c; lbCap.textContent = c; $('#lbCount').textContent = `${li + 1} / ${SHOTS.length}`; }
   function openLb(i) { li = i; showLb(); lastFocus = document.activeElement; lb.classList.add('open'); document.body.style.overflow = 'hidden'; $('#lbX').focus(); }
   const closeLb = () => { lb.classList.remove('open'); document.body.style.overflow = ''; lastFocus && lastFocus.focus(); };
   const stepLb = d => { li = (li + d + SHOTS.length) % SHOTS.length; showLb(); };
